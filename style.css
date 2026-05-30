@@ -1,0 +1,683 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url(https://db.onlinewebfonts.com/c/71521acafb1c2d8bca6f66548cdc4138?family=Jujutsu+Kaisen);
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  
+}
+  button, .ingressofot,.trailerfot{
+    cursor: pointer;
+    transition:  all 0.5s ease;
+    box-shadow: 2px 2px 5px rgba(255, 255, 255, 0.318);
+    border-radius: 10px;
+
+    }
+
+body{
+    overflow-x: hidden;
+    overflow-y: scroll;
+    background-color: black;
+}
+
+
+
+
+
+
+#prelod {
+    width: 100%;
+    height: 100vh;
+    background-color:#0b0b0b;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 3;
+}
+
+svg{
+    width: 40vw;
+    height: auto;
+    z-index: 4;
+    path{
+        fill: rgb(1, 6, 23);
+        stroke: rgb(21, 91, 255);
+        stroke-dasharray: 2100px;
+        stroke-dashoffset: 2100PX;
+    }
+}
+
+
+
+canvas{
+    position:absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    width: 100vw !important;
+    height: 100% !important;
+    scrollbar-width: none;
+    scroll-margin: none;
+
+}
+
+ 
+video{
+        position: absolute;
+        width: 100%;
+        height: 100vh;
+        z-index: -1;
+        object-fit: cover;
+        will-change: transform;
+        transform: translateZ(0);
+        source{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            
+        }
+    }
+
+.hero{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(Frame\ 30.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    
+    
+
+
+
+    .direita{
+        width: 50%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        gap:3%;
+        margin-left: 10%;
+
+        h1{
+            font-family: "Jujutsu Kaisen";
+            font-size: 8vw;
+             background: -webkit-linear-gradient(hsl(252, 100%, 93%), #0d00ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            padding: 1.1%;
+            
+         
+        }
+        
+        p{
+            font-family:monospace;
+            color: #F5F0F0;
+            font-weight: 300;
+            font-size: 20px;
+            line-height: 1.2em;
+            width: 90%;
+            overflow: hidden;
+
+        }
+
+        .botoes{
+            display: flex;
+            width: 100%;
+            overflow: visible;
+            gap:2%;
+            padding-left: 2.5%;
+                
+
+
+            .ingresso, .trailer{
+                padding: 16px;
+                background-color: transparent;
+                border: none;
+                outline: none;
+                transition-duration:all 0.5s;
+                box-shadow: 2px 2px 5px rgba(255, 255, 255, 0.318);
+                border-radius: 10px;
+
+            }
+
+            .ingresso{
+                background-color: #b4ceff;
+            }
+
+            .trailer{
+                background-color: rgba(2, 3, 65, 0.383);
+                color: #F5F0F0;
+                border: 1px solid rgba(255, 255, 255, 0.56);
+            }
+
+
+        }
+
+    }
+
+
+    .esquerda{
+        width: 50%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        img{
+            width: 100%;
+            height: 100%;
+        }
+    }
+}
+
+
+.video{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 32px 32px;
+
+    .yt{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 30px;
+         .iframe{
+            width: 90%;
+            height: 90%;
+            object-fit: cover;
+            padding: 32px;
+            overflow: hidden;
+            border-radius: 40px;
+            box-shadow: 10px 10px 50px rgba(0, 98, 255, 0.719);
+
+         }
+    }
+
+    
+
+
+}
+
+
+.cubo{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%;
+    height: 180lvh;
+    background-image: url(Camada_1.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-top: -1.4%;
+
+    .ceu{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 50vh;
+        padding: 32px;
+
+        h2{
+            background: -webkit-linear-gradient(#e2dbff, #0d00ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-family: "Jujutsu Kaisen";
+            font-size: 4vw;
+
+        }   
+            
+    }
+}
+.feitico{
+            width: 100%;
+            height: 30%;
+            display: flex;
+            justify-content:end;
+            align-items: center;
+            padding: 6%;
+            p{
+                 font-size: 32px;
+            color: #F5F0F0;
+            text-align: end;
+            font-family: monospace;
+            width: 40%;
+            line-height: 1.4em;
+
+
+            }}
+
+.frase{
+            width: 100%;
+            height: 30%;
+            display: flex;
+            justify-content:start;
+            align-items: center;
+            padding: 6%;
+
+            p{
+                 font-size: 32px;
+            color: #F5F0F0;
+            text-align: start;
+            font-family: monospace;
+            width: 40%;
+            line-height: 1.4em;
+
+            }
+        }
+
+
+footer{
+    width: 100%;
+    height: 100lvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+   video{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: -3;
+    object-fit: cover;
+   }
+
+    .direitafot{
+        width: 80%;
+        height: 80%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        gap: 3%;
+
+        h2{
+            font-family: "Jujutsu Kaisen";
+            font-size: 6vw;
+             background: -webkit-linear-gradient(hsl(252, 100%, 93%), #0d00ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            width: 80%;
+
+            
+        }
+
+        p{
+            font-family: monospace;
+            color: #F5F0F0;
+            font-weight: 300;
+            font-size: 24px;
+            line-height: 1.4em;
+            width: 50%;
+
+
+        }
+
+        .botoes{
+            padding: 16px;
+                background-color: transparent;
+                border: none;
+                outline: none;
+            .ingressofot{
+                background-color: #b1c7ff;
+                padding: 16px;
+                box-shadow: 2px 2px 5px rgba(255, 255, 255, 0.318);
+                border-radius: 10px;
+                border: none;
+                outline: none;
+            }
+
+           .trailerfot{
+                background-color: rgb(29, 29, 29);
+                color: #F5F0F0;
+                border: 1px solid rgba(255, 255, 255, 0.56);
+                padding: 16px;
+
+
+            }
+                
+        }
+
+
+
+    }
+
+}
+
+button:hover{
+    transform: translateY(-11px);
+    transform: scale(1.2);
+}
+
+
+@media (min-width:800px) and (max-width:1200px){
+
+
+
+    video{
+        object-position: center;
+        width: 100vw;
+    }
+
+    .hero{
+        display: flex;
+        flex-direction: column;
+        background-image: url(tablet.webp);
+        background-size:cover;
+        background-repeat: no-repeat;
+        
+        
+        .esquerda{
+            display: none;
+            width: 0%;
+            height: 0%;
+        }
+
+        .direita{
+            width: 100vw;
+            height: 100%;
+
+            p{
+                width: 50%;
+                margin: 0;
+                overflow: hidden;
+                color:white ;
+                
+            }
+        }
+
+    }
+
+
+
+    .feitico{
+        p{
+            width: 80%;
+        }
+    }
+
+    .frase{
+        p{
+            width: 80%;
+        }
+    }
+}
+
+p{
+    font-family:monospace;
+}
+
+
+@media (min-width:359px) and (max-width:430px) {
+
+    body{
+        overflow-x: hidden;
+    }
+
+    h1,h2{
+        font-family: "gojo";
+    }
+
+    p{
+        font-family: monospace ;
+    }
+
+    svg{
+        width: 80vw;
+    }
+
+
+    .hero {
+        background-image: url(MOBILE.HERO);
+        background-size: cover;
+        background-repeat: no-repeat;
+        height: 100lvh;
+
+        .esquerda{
+            display: none;
+            width: 0%;
+            height: 0%;
+        }
+
+        .direita{
+        width: 100%;
+        height: 100%;
+        padding: 10%;
+        justify-content: end;
+        margin: 0;
+
+        h1{
+            width:100%;
+            font-size: 12vw;
+            text-align: center;
+             background: -webkit-linear-gradient(hsl(232, 100%, 46%), #dad9df);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            
+        }
+
+        p{
+            font-size: 16px;
+            width:100% ;
+            font-family: monospace;
+        }
+
+        .botoes{
+            width: 100%;
+
+            .ingresso, .trailer{
+                padding: 10px;
+                font-size: 12px;
+
+            }
+        }
+
+        
+    }
+
+
+    
+    }
+
+
+
+    .video{
+        width: 100vw;
+        height: 60vh;
+        padding: 0px;
+        object-fit: cover;
+
+        .yt{
+            width: 100%;
+            height: 100%;
+            padding: 0px;
+            .iframe{
+                 height: 60%;
+                width: 95%;
+                box-shadow: 10px 10px 40px rgba(0, 98, 255, 0.324);
+
+            }
+        }
+
+        
+    }
+
+    canvas{
+        width: 100%;
+        height: 100%;
+        padding: 0px;
+    }
+
+    .cubo{
+        width: 100%;
+        height: 100vh;
+        background-image: url(MOBILEBG2.webp);
+        background-size: cover;
+        background-repeat: no-repeat;
+        margin: 0;
+
+        .ceu{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 10vh;
+        padding: 32px;
+
+        h2{
+            font-size: 7vw;
+            text-align: center;
+            overflow: hidden;
+        }
+
+
+    }
+
+    .feitico{
+            width: 100%;
+            height: 30%;
+            display: flex;
+            justify-content:end;
+            align-items: center;
+            p{
+            font-size: 16px;
+            color: #ffffff;
+            text-align: end;
+            font-family: monospace;
+            width: 100%;
+            line-height: 1.2em;
+            overflow: hidden;
+            }
+
+
+    .frase{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content:start;
+            align-items: center;
+
+            p{
+            font-size: 16px;
+            color: #F5F0F0;
+            text-align: start;
+            font-family: monospace;
+            width: 100%;
+            line-height: 1.2em;
+
+            }
+        }
+    }
+
+    }
+
+.frase{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content:start;
+            align-items: end;
+
+            p{
+            font-size: 16px;
+            color: #F5F0F0;
+            text-align: start;
+            font-family: monospace;
+            width: 80%;
+            line-height: 1.4em;
+            overflow: hidden;
+
+            }
+        }
+
+
+footer{
+    width: 100%;
+    height: 100lvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    .direitafot{
+        width: 100%;
+        height: 100lvh;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+
+        h2{
+            font-size: 8vw;
+            text-align: center;
+        }
+
+        p{
+            width: 80%;
+            font-size: 16px;
+            text-align: center;
+            overflow: hidden;
+            margin-top:10%;
+        }
+
+    }
+
+   .botoes{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 3%;
+    width: 100vw;
+
+    .ingresso, .trailer{
+            padding: 12px;
+            background-color: transparent;
+            border: none;
+            outline: none;
+            transition-duration:all 0.5s;
+    }
+
+    .ingressofot{
+                background-color: #F5F0F0;
+               
+                    padding:12px;
+                    font-size: 12px;
+            
+            }
+
+           .trailerfot{
+                background-color: rgb(29, 29, 29);
+                color: #F5F0F0;
+                border: 1px solid rgba(255, 255, 255, 0.56);
+                
+               
+                padding: 12px;
+                
+            }
+} 
+
+
+
+}
+
+p{
+    font-family: monospace;
+}
+
+}
